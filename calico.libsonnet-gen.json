@@ -1,0 +1,10 @@
+{
+  "description": "calico jsonnet library",
+  "groups": "crd.projectcalico.org",
+  "discover": {
+    "type": "github",
+    "repo": "https://github.com/projectcalico/calico",
+    "crdPath": "libcalico-go/config/crd",
+    "versionLimit": 4
+  }
+}
